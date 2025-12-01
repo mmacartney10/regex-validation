@@ -1,0 +1,7 @@
+# Regex Configuration File
+
+validation:
+  postcode:
+    pattern: "^([A-Z]{1,2}\\d[A-Z\\d]?)\\s?(\\d[A-Z]{2})$"
+    description: "UK postcode validation"
+    flags: "i"
