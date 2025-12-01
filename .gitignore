@@ -139,4 +139,4 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
 # macOS system files
-.DS-Store
+.DS_Store
