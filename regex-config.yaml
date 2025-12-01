@@ -1,7 +1,61 @@
 # Regex Configuration File
 
-validation:
-  postcode:
-    pattern: "^([A-Z]{1,2}\\d[A-Z\\d]?)\\s?(\\d[A-Z]{2})$"
-    description: "UK postcode validation"
-    flags: "i"
+postcode:
+  pattern: "^([A-Z]{1,2}\\d[A-Z\\d]?)\\s?(\\d[A-Z]{2})$"
+  description: "UK postcode validation"
+  flags: "i"
+
+email:
+  pattern: "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$"
+  description: "Email address validation"
+  flags: ""
+
+phone:
+  pattern: "^(\\+44\\s?7\\d{3}|07\\d{3})\\s?\\d{3}\\s?\\d{3}$"
+  description: "UK mobile phone number"
+  flags: ""
+
+url:
+  pattern: "^https?:\\/\\/(www\\.)?[-a-zA-Z0-9@:%._\\+~#=]{1,256}\\.[a-zA-Z0-9()]{1,6}\\b([-a-zA-Z0-9()@:%_\\+.~#?&//=]*)$"
+  description: "HTTP/HTTPS URL validation"
+  flags: ""
+
+creditCard:
+  pattern: "^(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14}|3[47][0-9]{13}|3[0-9]{13}|6(?:011|5[0-9]{2})[0-9]{12})$"
+  description: "Credit card number (Visa, MasterCard, Amex, Discover)"
+  flags: ""
+
+password:
+  pattern: "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*?&])[A-Za-z\\d@$!%*?&]{8,}$"
+  description: "Strong password (8+ chars, upper, lower, digit, special)"
+  flags: ""
+
+ipv4:
+  pattern: "^(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$"
+  description: "IPv4 address validation"
+  flags: ""
+
+date:
+  pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+  description: "ISO date format (YYYY-MM-DD)"
+  flags: ""
+
+time:
+  pattern: "^([01]?[0-9]|2[0-3]):[0-5][0-9](:[0-5][0-9])?$"
+  description: "Time format (HH:MM or HH:MM:SS)"
+  flags: ""
+
+uuid:
+  pattern: "^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+  description: "UUID v1-5 validation"
+  flags: "i"
+
+username:
+  pattern: "^[a-zA-Z0-9_-]{3,16}$"
+  description: "Username (3-16 chars, alphanumeric, underscore, hyphen)"
+  flags: ""
+
+hexColor:
+  pattern: "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+  description: "Hex color code (#RGB or #RRGGBB)"
+  flags: ""

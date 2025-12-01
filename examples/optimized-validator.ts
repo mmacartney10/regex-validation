@@ -1,5 +1,8 @@
 // Use pre-compiled regexes generated at build time
-import { getRegexByPath, VALIDATION_POSTCODE_UK } from "./generated-regexes";
+import {
+  getRegexByPath,
+  VALIDATION_POSTCODE_UK,
+} from "../scripts/generate-regexes";
 
 // Option 1: Use direct imports (fastest)
 export const validatePostcode = (postcode: string): boolean => {

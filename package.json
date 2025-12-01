@@ -8,10 +8,12 @@
     "build": "tsc",
     "start": "node dist/examples/javascript-usage.js",
     "test": "jest",
-    "generate-regexes": "tsx scripts/generate-regexes.ts"
+    "generate-regexes": "tsx scripts/generate-regexes.ts",
+    "rg": "tsx src/regex-generator.ts"
   },
   "dependencies": {
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.1.0",
+    "lodash": "^4.17.21"
   },
   "devDependencies": {
     "@types/jest": "^29.0.0",
